@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/vivekanope123/beds-defence-one-liner/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698)
 [![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/vivekanope123/beds-defence-one-liner/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698)
 
-The bed's own excuse for not letting you get up, in the bed's voice. The entry text, 125 of at most 280 characters:
+The bed's own excuse for not letting you get up, in the bed's voice. The entry text, 157 of at most 280 characters:
 
-> Your honour, he set the alarm across the room, got up, switched it off, and came back to me. I am not a trap; I am a witness.
+> Your honour, he set the alarm across the room, got up, silenced it, then climbed back in and pulled the blanket to his chin. I am not a trap; I am a witness.
 
 ## How it was chosen
 

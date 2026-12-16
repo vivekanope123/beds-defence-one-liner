@@ -15,7 +15,7 @@ ALTERNATIVES = [
     Draft('The pillow betrayed you first, so technically I was only following the chain of command.', (3, 4, 5)),
 ]
 
-CHOSEN = 'Your honour, he set the alarm across the room, got up, switched it off, and came back to me. I am not a trap; I am a witness.'
+CHOSEN = 'Your honour, he set the alarm across the room, got up, silenced it, then climbed back in and pulled the blanket to his chin. I am not a trap; I am a witness.'
 
 
 def main():
